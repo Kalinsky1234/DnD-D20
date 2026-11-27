@@ -45,7 +45,7 @@ pip install pygame-ce
 
 ### 3. Запуск приложения
 ```bash
-python altar_2d20-v5.py
+python altar_2d20-v4.py
 ```
 
 ---
